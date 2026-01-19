@@ -10,7 +10,7 @@ package javaapplication1;
  */
 public class Student {
     private String name;
-    private int sid;
+    private int Sid;
 
     /**
      * @return the name
